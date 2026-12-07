@@ -6,6 +6,7 @@
 <title>Chompy: Brush Time</title>
 <meta name="description" content="Chompy turns two minutes of tooth brushing into a game for kids aged 2 to 6.">
 <meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
   @font-face { font-family:"Baloo 2"; src:url(img/Baloo2-Bold.ttf); font-weight:700; }
   @font-face { font-family:"Nunito"; src:url(img/Nunito-Regular.ttf); font-weight:400; }
@@ -25,12 +26,15 @@
   .card p { margin:0; font-size:16px; }
   .links { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:56px; }
   .links a { background:var(--teal); color:#fff; text-decoration:none; font-weight:700; padding:12px 20px; border-radius:14px; }
-  footer { border-top:1px solid #e6dfcc; padding:24px 0 40px; font-size:14px; color:#5b6d6a; }
-  footer a { color:var(--deep); }
+  h1 { font-weight:700; }
+  p { max-width:none; color:inherit; font-size:inherit; }
+  .publisher { font-size:15px; color:#5b6d6a; margin:0 0 48px; }
+  .site-header, .site-footer { background:var(--cream); border-color:#e6dfcc; }
   @media (max-width:700px){ .hero{flex-direction:column-reverse; text-align:center; padding-top:40px;} .hero img.chompy{width:200px;} .grid{grid-template-columns:1fr;} h1{font-size:40px;} .links{justify-content:center;} }
 </style>
 </head>
 <body>
+<header class="site-header"><div class="wrap"><a class="brand" href="/">Idiha Holdings</a><nav class="site-nav" aria-label="Main"><a href="/">Home</a><a href="/about/">About</a><a href="/chompy/" aria-current="page">Chompy</a><a href="/contact/">Contact</a></nav></div></header>
 <div class="wrap">
   <div class="hero">
     <div>
@@ -52,7 +56,11 @@
     <a href="https://docs.google.com/document/d/e/2PACX-1vRF4dvb-jAV_-PCU3_CZd1e0hBUpdvrwgnergqxvfJEcNgGVkzv7_RFRWjMaFjizMmYN85tr3I0dwH-/pub">Privacy policy</a>
     <a href="mailto:admin@idiha.com.au?subject=Chompy">Email us</a>
   </div>
+  <p class="publisher">Chompy is developed and published by <a href="/about/">Idiha Holdings Pty Ltd</a>, Melbourne, Australia.</p>
 </div>
-<footer><div class="wrap">Chompy is published by Idiha Holdings Pty Ltd (ABN 19 625 029 450), PO Box 8281, Armadale VIC 3143, Australia. Contact <a href="mailto:admin@idiha.com.au">admin@idiha.com.au</a>.<br>© 2026 Idiha Holdings Pty Ltd. All rights reserved.</div></footer>
+<footer class="site-footer"><div class="wrap">
+  © 2026 Idiha Holdings Pty Ltd · ABN 19 625 029 450 · PO Box 8281, Armadale VIC 3143, Australia
+  <div class="footer-links"><a href="/chompy/">Chompy</a><a href="https://docs.google.com/document/d/e/2PACX-1vRF4dvb-jAV_-PCU3_CZd1e0hBUpdvrwgnergqxvfJEcNgGVkzv7_RFRWjMaFjizMmYN85tr3I0dwH-/pub">Chompy privacy policy</a><a href="https://docs.google.com/document/d/e/2PACX-1vSla7d92BU571cLbhzUb3ZEQ9iGJsOGxiUx7npwGDCQ0kOUqWu-DfK4p_atovgCbKxhYS2EM1nyLJ0T/pub">Chompy support</a><a href="mailto:admin@idiha.com.au">admin@idiha.com.au</a></div>
+</div></footer>
 </body>
 </html>
