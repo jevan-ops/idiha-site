@@ -3,38 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Idiha Holdings</title>
-<meta name="description" content="Idiha Holdings Pty Ltd is a private Australian company that holds long-term interests in privately owned businesses and develops its own consumer software.">
+<title>Chompy: Brush Time · Idiha Holdings</title>
+<meta name="description" content="Chompy: Brush Time, a teeth-brushing app for kids aged 2 to 6, coming to the App Store for iPhone. Published by Idiha Holdings Pty Ltd.">
 <link rel="stylesheet" href="/assets/site.css">
+<style>
+  @font-face { font-family:"Baloo 2"; src:url(/chompy/img/Baloo2-Bold.ttf); font-weight:700; }
+  @font-face { font-family:"Nunito"; src:url(/chompy/img/Nunito-Regular.ttf); font-weight:400; }
+  .hero-chompy { background:#FAF6EC; border-bottom:1px solid var(--line); }
+  .hero-chompy .wrap { display:flex; align-items:center; gap:40px; padding-top:64px; padding-bottom:56px; }
+  .hero-chompy img { width:240px; height:auto; flex:none; }
+  .hero-chompy h1 { font-family:"Baloo 2",sans-serif; font-weight:700; font-size:50px; line-height:1.05; color:#127C74; margin:0 0 14px; }
+  .hero-chompy p { font-family:"Nunito",-apple-system,sans-serif; font-size:20px; color:#1f3b38; margin:0 0 22px; }
+  .badge { display:inline-block; background:#FF7A5C; color:#fff; font-family:var(--sans); font-weight:700; padding:9px 18px; border-radius:999px; font-size:15px; text-decoration:none; }
+  .linkgrid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+  .linkgrid a { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; text-decoration:none; color:var(--ink); font-size:19px; }
+  .linkgrid a span { display:block; font-family:var(--sans); font-size:13px; color:var(--muted); margin-top:4px; }
+  .linkgrid a:hover { border-color:var(--accent); }
+  main.wrap.after-hero { padding-top:8px; }
+  main.wrap.after-hero section:first-child { border-top:0; margin-top:40px; padding-top:0; }
+  .hero-chompy img { width:220px; }
+  @media (max-width:700px) {
+    .hero-chompy .wrap { flex-direction:column-reverse; text-align:center; gap:20px; padding-top:36px; padding-bottom:40px; }
+    .hero-chompy img { width:180px; }
+    .hero-chompy h1 { font-size:40px; }
+    .hero-chompy p { font-size:18px; }
+    .linkgrid { grid-template-columns:1fr; }
+  }
+</style>
 </head>
 <body>
 <header class="site-header"><div class="wrap"><a class="brand" href="/">Idiha Holdings</a><nav class="site-nav" aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/chompy/">Chompy</a><a href="/contact/">Contact</a></nav></div></header>
-<main class="wrap">
-  <h1>A private Australian company, built for the long term.</h1>
-  <p>Idiha Holdings Pty Ltd is based in Melbourne. We hold long-term interests in privately owned businesses, and we develop and publish our own consumer software.</p>
-
+<div class="hero-chompy"><div class="wrap">
+  <div>
+    <h1>Chompy: Brush Time</h1>
+    <p>A teeth-brushing app for kids aged 2 to 6. Two minutes of brushing, turned into a game.</p>
+    <a class="badge" href="/chompy/">Coming soon to the App Store for iPhone</a>
+  </div>
+  <img src="/chompy/img/chompy.png" alt="Chompy celebrating with his toothbrush">
+</div></div>
+<main class="wrap after-hero">
   <section>
-    <h2>What we do</h2>
-    <p><strong>Long-term interests.</strong> We hold interests in privately owned Australian businesses and take a patient, long-term view of them.</p>
-    <p><strong>Our own software.</strong> We design, build and publish a small number of focused consumer apps, starting with an app for young children and their families.</p>
+    <h2>Published by Idiha Holdings Pty Ltd</h2>
+    <p>Chompy is developed and published by Idiha Holdings Pty Ltd, a private Australian company based in Melbourne, Victoria (ABN 19 625 029 450). Idiha holds long-term interests in privately owned businesses and develops and publishes its own consumer software.</p>
   </section>
 
   <section>
-    <h2>Our products</h2>
-    <a class="product" href="/chompy/">
-      <img src="/chompy/img/chompy.png" alt="Chompy, the character from Chompy: Brush Time">
-      <div>
-        <h3>Chompy: Brush Time</h3>
-        <p>A teeth-brushing app that turns two minutes of brushing into a game for children aged 2 to 6.</p>
-        <p class="meta">Coming soon to the App Store for iPhone →</p>
-      </div>
-    </a>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email <a href="mailto:admin@idiha.com.au">admin@idiha.com.au</a><br>
-    Post: PO Box 8281, Armadale VIC 3143, Australia</p>
+    <h2>More</h2>
+    <div class="linkgrid">
+      <a href="/about/">About<span>Company details and approach</span></a>
+      <a href="/contact/">Contact<span>admin@idiha.com.au</span></a>
+      <a href="https://docs.google.com/document/d/e/2PACX-1vRF4dvb-jAV_-PCU3_CZd1e0hBUpdvrwgnergqxvfJEcNgGVkzv7_RFRWjMaFjizMmYN85tr3I0dwH-/pub">Privacy policy<span>Chompy: Brush Time</span></a>
+      <a href="https://docs.google.com/document/d/e/2PACX-1vSla7d92BU571cLbhzUb3ZEQ9iGJsOGxiUx7npwGDCQ0kOUqWu-DfK4p_atovgCbKxhYS2EM1nyLJ0T/pub">Support<span>Chompy: Brush Time</span></a>
+    </div>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap">
